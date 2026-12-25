@@ -22,7 +22,14 @@ I am currently developing practical projects focused on network security, secure
 
 ## Featured Projects
 
-Projects are currently in development.
+### [Zero Trust Network Lab](https://github.com/aminh-cs/zero-trust-network-lab)
+A Python-based simulation of a Zero Trust access-control policy engine, with explicit authorization, least privilege, device-posture verification, default-deny behavior, configurable JSON policies, decision tracing, explainable access decisions, and structured audit logging. Tested with pytest and Hypothesis, with CI for formatting, linting, type checking, and tests.
+
+### [Network Security Monitor](https://github.com/aminh-cs/network-security-monitor)
+An offline PCAP/PCAPNG analysis tool built with Python and Scapy. It summarizes protocol and IP activity, reports top source IPs, and generates explainable alerts for high packet counts and rolling-window packet bursts, with JSON output and a reproducible synthetic demo capture.
+
+### [Network Security Toolkit](https://github.com/aminh-cs/network-security-toolkit)
+A fundamentals project: a Python command-line toolkit for IP address analysis, subnet calculations, port classification, and TCP connectivity testing, with input validation and automated unit and CLI tests.
 
 ## Research
 
